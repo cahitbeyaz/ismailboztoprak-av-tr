@@ -8,11 +8,13 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    var analyticsGranted = false;
+    try { analyticsGranted = localStorage.getItem('cerez-izni') === 'granted'; } catch (e) {}
     gtag('consent', 'default', {
       'ad_storage': 'denied',
       'ad_user_data': 'denied',
       'ad_personalization': 'denied',
-      'analytics_storage': 'denied'
+      'analytics_storage': analyticsGranted ? 'granted' : 'denied'
     });
     gtag('js', new Date());
   </script>
