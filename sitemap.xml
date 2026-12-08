@@ -1,7 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ismailboztoprak.av.tr/</loc>
     <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/en/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/blog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/en/blog/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/blog/mirasin-reddi/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/mirasin-reddi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/renunciation-of-inheritance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/mirasin-reddi/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/en/blog/renunciation-of-inheritance/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/mirasin-reddi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/renunciation-of-inheritance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/mirasin-reddi/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/blog/odeme-emrine-itiraz/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/odeme-emrine-itiraz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/objection-to-payment-order/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/odeme-emrine-itiraz/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/en/blog/objection-to-payment-order/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/odeme-emrine-itiraz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/objection-to-payment-order/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/odeme-emrine-itiraz/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/blog/dava-sarti-arabuluculuk/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/dava-sarti-arabuluculuk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/mandatory-mediation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/dava-sarti-arabuluculuk/"/>
+  </url>
+  <url>
+    <loc>https://ismailboztoprak.av.tr/en/blog/mandatory-mediation/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://ismailboztoprak.av.tr/blog/dava-sarti-arabuluculuk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ismailboztoprak.av.tr/en/blog/mandatory-mediation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ismailboztoprak.av.tr/blog/dava-sarti-arabuluculuk/"/>
   </url>
 </urlset>
